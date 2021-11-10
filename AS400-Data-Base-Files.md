@@ -108,6 +108,10 @@ There are two types:
 
 ### Types of Access Path
 * Arrival sequence access path
-* Keyed sequence access path   
+* Keyed sequence access path
+  * This type of access path is updated in the contents of a key field is changed.   
                      
-                                                 
+# WRKQRY 
+***
+* It acts as a query builder where we can make our query based on the options provided.
+                                               
