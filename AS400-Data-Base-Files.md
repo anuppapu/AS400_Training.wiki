@@ -6,6 +6,12 @@
 * It‘s type PF.
 * Maximum number of fields -> 8000. 
 * Maximum no of key fields -> 120.
+* Maximum no. of members that a single PF can have is 32,766
+* Maximum size of a  member in a PF is 32,766 bytes
+* Maximum length of a file name is 10 characters
+* Maximum length of a record format name is 10 characters
+* Maximum length of a field name is 10 characters
+
 * `CRTPF `command is used to create physical file.
 
 # Levels of entries in physical file
@@ -28,7 +34,7 @@ UNIQUE, LIFO, FIFO, FCFO, REF are the keywords used at file level.
 
 ### Key field level entries: 
 The field names used as key fields are specified. (`DESCEND, SIGNED, ABSVAL, UNSIGNED, ZONE, NOALTSEQ, DIGIT`)
- 
+
 # Valid Data Types
 ***
 
