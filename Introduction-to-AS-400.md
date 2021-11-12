@@ -71,3 +71,25 @@ USER -- Application S/W -- OS S/W -- SLIC --- Hardware
 # Client Access Software:
 ***
 * Enable communication between client and server.
+* IBM Personal Communication 
+* RENEX 
+* MOCHA SOFT (TN5250)
+* RUMBA/400 
+
+# Utilities
+***
+
+* IBM has provided some utilities along with system that help developer while building application. 
+* They are called as Application Development Tool Set (ADTS).
+
+* > `SEU `– Source Entry Utility – used to code the programs, structure of database files etc. 
+* > `DFU `– Data File Utility – used to make data entry directly in to the database files.
+* > `SDA `– Screen Design Aid – used to create User Interface, i.e., the screens used in interactive programs.
+* > `RLU `– Report Layout Utility – used to design the layouts of the reports that are going to be used in the programs.
+* > `PDM `– Program Development Manager – an in-built utility for the user to navigate through various source physical files etc.
+
+# ASP: Auxiliary Storage Pool
+***
+
+* The logical partition on AS/400 is called as Auxiliary Storage Pool (ASP). The ASP is like C drive D drive etc on Personal Computers except that the ASPs on AS/400 are numbered. 
+* Within ASP are what are called as Libraries. 
