@@ -1,4 +1,4 @@
-# HOW TO CALL CL WITH NUMERIC PARAMETER FROM COMMAND LINE?
+### # HOW TO CALL CL WITH NUMERIC PARAMETER FROM COMMAND LINE?
 -The parameter is 7,0 in the program and the value need to passed is 12
 
 -You need to pass numeric parameters as hex. Your call will look like…
