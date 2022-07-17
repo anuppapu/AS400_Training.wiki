@@ -13,10 +13,10 @@ of positions between the quotes an even amount.
 
 1.23 '456' 789 'A much longer value than any of the others'
 
-PARM       NBR1       TYPE(*DEC)   LEN(7 2)
-PARM       SHORTCHAR  TYPE(*CHAR)  LEN(3)
-PARM       KWD(NBR2)  TYPE(*DEC)   LEN(3)
-PARM       LONGCHAR   TYPE(*CHAR)  LEN(60)
+* PARM       NBR1       TYPE(*DEC)   LEN(7 2)
+* PARM       SHORTCHAR  TYPE(*CHAR)  LEN(3)
+* PARM       KWD(NBR2)  TYPE(*DEC)   LEN(3)
+* PARM       LONGCHAR   TYPE(*CHAR)  LEN(60)
 
 CALL PGM(ITJPGM)
      PARM(X'0000123F' '456' X'789F' 'A much longer value than any of the others')
