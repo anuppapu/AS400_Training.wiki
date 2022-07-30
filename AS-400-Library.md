@@ -36,3 +36,7 @@
 * Add Library List Entry (`ADDLIBLE`)
 * Work With Libraries Using PDM (`WRKLIBPDM)`
 
+# Note : For one job max of 25 libraries can be defined.
+
+
+
